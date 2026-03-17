@@ -1,0 +1,53 @@
+const Map<String, Map<String, String>> translations = {
+  'en': {
+    'welcome': 'Welcome to AgriConnect',
+    'selectLanguage': 'Select Language',
+    'continueText': 'Continue',
+    'farmer': 'Farmer',
+    'owner': 'Owner',
+    'dashboard': 'Dashboard',
+    'bookings': 'Bookings',
+    'support': 'Support',
+    'profile': 'Profile',
+    'voiceBooking': 'Voice Booking',
+    'nearbyEquipment': 'Nearby Equipment',
+    'quickBook': 'Quick Book Now',
+    'weather': 'Sunny',
+    'humidity': '45% Humidity',
+    'wind': '12 km/h Wind'
+  },
+  'ta': {
+    'welcome': 'அக்ரிகனெக்ட்டிற்கு வரவேற்கிறோம்',
+    'selectLanguage': 'மொழியைத் தேர்ந்தெடுக்கவும்',
+    'continueText': 'தொடரவும்',
+    'farmer': 'விவசாயி',
+    'owner': 'உரிமையாளர்',
+    'dashboard': 'டாஷ்போர்டு',
+    'bookings': 'பதிவுகள்',
+    'support': 'ஆதரவு',
+    'profile': 'சுயவிவரம்',
+    'voiceBooking': 'குரல் முன்பதிவு',
+    'nearbyEquipment': 'அருகிலுள்ள உபகரணங்கள்',
+    'quickBook': 'விரைவான முன்பதிவு',
+    'weather': 'வெயில்',
+    'humidity': '45% ஈரப்பதம்',
+    'wind': '12 கிமீ/மணி காற்று'
+  },
+  'hi': {
+    'welcome': 'एग्रीकनेक्ट में आपका स्वागत है',
+    'selectLanguage': 'भाषा चुनें',
+    'continueText': 'जारी रखें',
+    'farmer': 'किसान',
+    'owner': 'मालिक',
+    'dashboard': 'डैशबोर्ड',
+    'bookings': 'बुकिंग',
+    'support': 'सहायता',
+    'profile': 'प्रोफ़ाइल',
+    'voiceBooking': 'वॉयस बुकिंग',
+    'nearbyEquipment': 'आस-पास के उपकरण',
+    'quickBook': 'अभी बुक करें',
+    'weather': 'धूप',
+    'humidity': '45% आर्द्रता',
+    'wind': '12 किमी/घंटा हवा'
+  }
+};
